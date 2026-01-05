@@ -44,5 +44,5 @@ app.*.map.json
 /android/app/profile
 /android/app/release
 *.env
-/intisave/firebase.json
+**/firebase.json
 /android/app/google-services.json
